@@ -1,0 +1,8 @@
+{
+  "name": "https://chefai-cadernodereceitasdapati.vercel.app/",
+  "description": "Um caderno de receitas inteligente para a família da Pati, com transcrição por IA e organização automática.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

@@ -1,0 +1,18 @@
+
+{
+  "name": "chef.ai Caderno de receitas da Pati",
+  "short_name": "chef.ai",
+  "description": "Caderno de receitas inteligente da família",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#E67E22",
+  "theme_color": "#E67E22",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/LDzRtdMp/patitour-2026-02-09-T075239-692.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
